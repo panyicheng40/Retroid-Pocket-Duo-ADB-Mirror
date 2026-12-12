@@ -1,0 +1,19 @@
+# 编译产物与运行时生成物
+RpDuoMirror.exe
+RpDuoMirror.pdb
+app.log
+config.ini
+app.ico
+
+# 第三方二进制：scrcpy / adb 请自行下载，不入库
+scrcpy/
+bin/
+
+# 自定义机身图（版权归原作者，不入库）
+device/duo-body.png
+device/duo-body-photo.png
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+*.tmp

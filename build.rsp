@@ -1,0 +1,15 @@
+/nologo
+/platform:x64
+/target:winexe
+/codepage:65001
+/optimize+
+/out:RpDuoMirror.exe
+/win32icon:app.ico
+# No app.ico yet? run make-icon.ps1 first, or delete the /win32icon line (icon is cosmetic).
+/win32manifest:src\app.manifest
+/r:System.dll
+/r:System.Core.dll
+/r:System.Drawing.dll
+/r:System.Windows.Forms.dll
+/r:System.Management.dll
+src\RpDuoMirror.cs
