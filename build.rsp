@@ -13,3 +13,6 @@
 /r:System.Windows.Forms.dll
 /r:System.Management.dll
 src\RpDuoMirror.cs
+src\RpDuoMirror.Device.cs
+src\RpDuoMirror.Adb.cs
+src\RpDuoMirror.Body.cs
